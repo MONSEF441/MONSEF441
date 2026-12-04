@@ -1,48 +1,42 @@
-# Hi, I'm Monsef Bougaidan 👋
+## Selected work
 
-Software Engineering student in **Licence IDAI** (*Ingénierie de Développement d'Applications Informatiques*) at **FST Tanger**, focused on **backend development**, **API design**, and **system architecture**.
+<div align="center">
 
-🎯 **Currently seeking a Bac+3 PFE Software Engineering Internship** (starting **March 2027**) in **.NET / C#** or **PHP / Laravel** backend development.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=monsef441&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95937479%3Fu%3Da37ab1c3e931ec204d2b61582e77780164588542%26v%3D4" alt="monsef441 hero visual" />
+</p>
 
-📄 **[View My CV (PDF)](https://github.com/MONSEF441/CV/blob/main/Monssef_Bougaidan_PFE.pdf)** · 📂 **[CV Repository](https://github.com/MONSEF441/CV)**
+<p><b>Backend Developper</b></p>
 
----
+</div>
 
-### 🛠️ Tech Stack & Tools
+## The idea behind the work
 
-* **Backend & Languages:** C#, .NET Core / ASP.NET Core, C++, Java, PHP, Laravel
-* **Databases & Data Access:** SQL Server, PostgreSQL, T-SQL, ADO.NET, Stored Procedures
-* **Architecture & APIs:** RESTful APIs, 3-Tier Architecture, Microservices, JWT Authentication & RBAC, Swagger
-* **DevOps, Modeling & IoT:** Docker, Docker Compose, Git/GitHub, UML (PlantUML / Mermaid), ESP32
+> Software Engineering Student in FST Tangier 
 
----
+- 📍 Based in **Morocco**
+- 📄 [View my CV](https://github.com/MONSEF441/MONSEF441/blob/main/Monssef_Bougaidan_PFE.pdf)
+- *Small, useful work over vague claims.*
 
-### 🚀 Featured Projects
+## Case studies
 
-#### **[StudentApiServer](https://github.com/MONSEF441/StudentApiServer)**
-> **ASP.NET Core · SQL Server · ADO.NET · 3-Tier Architecture**
-* Built a RESTful API server separated into Presentation, Business Logic, and Data Access layers.
-* Implemented stored-procedure-driven data operations with ADO.NET and documented endpoints using Swagger.
+<table>
+  <tr><td width="32%"><b><a href="https://github.com/MONSEF441/StudentApiServer">StudentApiServer</a></b></td><td>RESTful Student Management API built with ASP.NET Core, ADO.NET, 3-Tier Architecture, JWT auth, and refresh token rotation.<br/><sub>C# · ASP.NET Core · SQL Server</sub></td></tr>
+  <tr><td width="32%"><b><a href="https://github.com/MONSEF441/Driving-License-Management-App">Driving-License-Management-App</a></b></td><td>Desktop Driving & Vehicle License Management System (DVLD) using C# WinForms, ADO.NET, and a 14-table relational database.<br/><sub>C# · WinForms · SQL Server</sub></td></tr>
+  <tr><td width="32%"><b><a href="https://github.com/MONSEF441/minishop">Minishop</a></b></td><td>E-commerce web application featuring product catalog management, shopping cart workflows, and order processing.<br/><sub>HTML · CSS · PHP · MySQL</sub></td></tr>
+  <tr><td width="32%"><b><a href="https://github.com/MONSEF441/BankSystem">BankSystem</a></b></td><td>Console-based banking management system applying OOP principles for client/user CRUD, transactions, and currency exchange.<br/><sub>C++ · OOP</sub></td></tr>
+  <tr><td width="32%"><b><a href="https://github.com/MONSEF441/DataStructures-Libraries-Implementation">DataStructures-Libraries-Implementation</a></b></td><td>Custom C++ header libraries implementing core data structures from scratch, including Vectors , Stacks , Queues.<br/><sub>C++ · Data Structures</sub></td></tr>
+</table>
+## Creative toolkit
 
-#### **[Driving-License-Management-App (DVLD)](https://github.com/MONSEF441/Driving-License-Management-App)**
-> **C# · WinForms · SQL Server · ADO.NET**
-* Developed a full desktop management system for driving licenses, tests, applications, and renewals backed by a normalized 14-table relational database.
-* Documented the system end-to-end with custom architecture, workflow, and ERD diagrams.
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-#### **[DataStructures-Libraries-Implementation](https://github.com/MONSEF441/DataStructures-Libraries-Implementation)**
-> **C++ · Algorithms & Memory Management**
-* Implemented core data structures from scratch—including Linked Lists, Stacks, Queues, Binary Search Trees, and AVL Trees—as reusable C++ libraries.
+## Make something memorable
 
-#### **[BankSystem](https://github.com/MONSEF441/BankSystem)**
-> **C++ · Object-Oriented Programming**
-* Built a modular console banking application featuring user permissions, transaction logging, and currency exchange management.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=monsef441&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95937479%3Fu%3Da37ab1c3e931ec204d2b61582e77780164588542%26v%3D4" alt="monsef441 social visual" />
+</p>
 
-#### **[TP-IoT-SmartRoom](https://github.com/MONSEF441/TP-IoT-SmartRoom)**
-> **ESP32 · Embedded C++ · IoT**
-* Designed an embedded smart-room prototype integrating sensors and microcontroller communication.
+<a href="https://github.com/monsef441">GitHub</a>
 
----
-
-### 📫 Connect
-* **GitHub:** [@MONSEF441](https://github.com/MONSEF441)
-* **CV:** [Monssef_Bougaidan_PFE.pdf](https://github.com/MONSEF441/CV/blob/main/Monssef_Bougaidan_PFE.pdf)
+<p align="center"><sub>Monssef Bougaidan · Creative portfolio generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
